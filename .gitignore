@@ -1,0 +1,6 @@
+data/
+work/
+__pycache__/
+*.safetensors
+*.zip
+check_*.jsonl
